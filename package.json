@@ -1,0 +1,10 @@
+{
+  "name": "liquid-staking-derivative-core",
+  "version": "1.0.0",
+  "description": "Smart contracts for liquid staking derivatives and yield-bearing tokens",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  },
+  "author": "Alex000115",
+  "license": "MIT"
+}
